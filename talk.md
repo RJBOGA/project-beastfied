@@ -123,7 +123,8 @@ To keep Dev, Product Owner, and Founder communication clean without confusion:
 
 ### Repository state — your question "did we push this to git?"
 - Every step is committed on `main` here and reaches Lovable's project repository through the platform sync.
-- Your GitHub repo `RJBOGA/project-beastfied` still had only "Initial commit" on `main` plus the `talk` branch. You approved pushing the current code as a branch + pull request; that push is happening now — merge it when you're happy with the diff.
+- Your GitHub repo `RJBOGA/project-beastfied` had only "Initial commit" on `main` plus the `talk` branch. You approved a branch + pull request: **PR #1 is open — https://github.com/RJBOGA/project-beastfied/pull/1** (branch `landing-locked`, all 147 files verified byte-for-byte against the local copy). Merge it when you're happy with the diff.
+- Heads-up: that repository is **public**. `.env` only carries the Supabase publishable key and project URL (no secret key), so nothing private went up — but anyone can now read the code. Say the word if you want it made private.
 
 ### Action items for you
 - [ ] **Scroll the dial on your phone** and tell me whether the highlighted bowl reads right.

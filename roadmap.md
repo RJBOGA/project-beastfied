@@ -10,7 +10,7 @@
 - [x] Curate the demo menu to 10 items, apply approved BYO/protein prices and store operating defaults.
 - [x] Verify the landing and menu flows on desktop/mobile, run tests, and update project documentation.
 - [x] Lock the landing page (December 6, 2026): static hero photo, launch intro, smooth scroll, scroll/idle motion, signature-meals rotary dial with a phone layout, light mode, and site-wide cursor/touch glow.
-- [ ] Push the current code to the owner's GitHub repository as a branch and open a pull request for review.
+- [x] Push the current code to the owner's GitHub repository as a branch and open a pull request for review (PR #1, `landing-locked`).
 
 ## Later phases
 

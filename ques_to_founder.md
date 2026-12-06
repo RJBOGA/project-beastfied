@@ -88,4 +88,4 @@ You approved the landing page as it stands. Dev will not change it further unles
 - [ ] **Scroll the dial on a real phone** — the phone layout was checked in a simulated phone only.
 - [ ] **Glance at light mode** on the menu, sign-in and admin pages — only the home page was reviewed in light mode.
 - [ ] **Change the temporary admin password** (`Test@1234`) before any public launch.
-- [ ] **Review and merge the GitHub pull request** once Dev pushes the current code there.
+- [ ] **Review and merge PR #1**: https://github.com/RJBOGA/project-beastfied/pull/1 — the current code is on the `landing-locked` branch, every file verified against the local copy. Note the repo is public; `.env` there holds only the Supabase publishable key.
